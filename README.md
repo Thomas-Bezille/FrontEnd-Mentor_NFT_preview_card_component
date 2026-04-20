@@ -31,7 +31,7 @@ Users should be able to:
 ### Links
 
 - [Github](https://github.com/Thomas-Bezille/FrontEnd-Mentor_NFT_preview_card_component)
-- [Live]()
+- [Live](https://front-end-mentor-nft-preview-card-c.vercel.app/)
 
 ## My process
 
